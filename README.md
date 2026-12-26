@@ -48,3 +48,11 @@ Metadata audit is a first filter, not a security review or legal advice. A clean
 ## License
 
 MIT — use it, fork it, improve it. Issues and PRs welcome.
+
+## Roadmap
+
+- **Milestone 1:** broader documented rules engine over public metadata, per-rule rationale and false-positive notes, fixture test suite.
+- **Milestone 2:** machine-readable JSON report with versioned schema, Markdown report, CI integration with exit codes and example workflow, offline cached snapshots.
+- **Milestone 3:** documentation, at least five worked examples, community trial with small maintainers, iteration release from trial feedback.
+
+All results MIT-licensed, runnable offline, no account, no telemetry. Worked examples: see `examples/worked-examples.md`. Tests: `python3 -m unittest discover -s tests`.
